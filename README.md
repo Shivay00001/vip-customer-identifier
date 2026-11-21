@@ -1,5 +1,7 @@
 # VIP Customer Identifier
 
+Built by [VisionQuantech](https://visionquantech.com) — AI agents, apps & tools for small businesses.
+
 Paste customer purchase data (name, total purchases, visits, last purchase date) -> a transparent score (value + frequency + recency, 0-100) and a VIP / Regular / At-risk tier, with the scoring rule shown on every result.
 
 ## Run
